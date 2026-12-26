@@ -21,6 +21,7 @@ This list groups resources by the job they help with. It is not a ranking or a c
 - [WorksheetWorks: Pre-Cursive Handwriting Practice](https://www.worksheetworks.com/english/writing/handwriting/precursive-practice.html) — An intermediate style option alongside print and cursive formats.
 - [WorksheetWorks: Cursive Handwriting Practice](https://www.worksheetworks.com/english/writing/handwriting/cursive-practice.html) — The connected-writing option in the same collection.
 - [Cursive Practice Sheets](https://cursivepracticesheets.com/) — A free browser worksheet maker for typed names, letters, words, short sentences and numbers, with print/cursive lettering, writing guides, A4 or US Letter paper, and PDF download. Maintainer-affiliated; see disclosure below.
+- [SkillXM (LianXueBao)](https://skillxm.cn/) — Chinese-character handwriting worksheet maker for primary-school learners: type characters or words and generate printable tracing sheets （描红） with stroke-order and pinyin modes in 田字格/米字格 grids; free to use without sign-up, with a daily free PDF export quota. Operator-affiliated; see disclosure in this PR.
 
 ## Planning a short activity
 
