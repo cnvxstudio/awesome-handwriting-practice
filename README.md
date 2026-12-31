@@ -21,6 +21,7 @@ This list groups resources by the job they help with. It is not a ranking or a c
 - [WorksheetWorks: Pre-Cursive Handwriting Practice](https://www.worksheetworks.com/english/writing/handwriting/precursive-practice.html) — An intermediate style option alongside print and cursive formats.
 - [WorksheetWorks: Cursive Handwriting Practice](https://www.worksheetworks.com/english/writing/handwriting/cursive-practice.html) — The connected-writing option in the same collection.
 - [Cursive Practice Sheets](https://cursivepracticesheets.com/) — A free browser worksheet maker for typed names, letters, words, short sentences and numbers, with print/cursive lettering, writing guides, A4 or US Letter paper, and PDF download. Maintainer-affiliated; see disclosure below.
+- [CursiveGenerator.work: Cursive Worksheet Generator](https://cursivegenerator.work/cursive-worksheet-generator/) — In Copy mode, put each word in a short spelling list on its own line, with a cursive model and a separate ruled line for independent writing. Contributor-affiliated.
 
 ## Planning a short activity
 
